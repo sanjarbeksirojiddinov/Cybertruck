@@ -1,0 +1,50 @@
+@font-face {
+  font-display: swap; 
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  src: url(../fonts/manrope-v20-latin-regular.woff2) format('woff2'); 
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  src: url(../fonts/manrope-v20-latin-500.woff2) format('woff2'); 
+}
+@font-face {
+  font-display: swap; 
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  src: url(../fonts/manrope-v20-latin-600.woff2) format('woff2'); 
+}
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+}
+
+body {
+    font-family: 'Manrope',sans-serif ;
+  background-color: black;
+}
+
+.containers {
+  max-width: 1170px;
+  margin: 0 auto;
+}
+
+.hero-section{
+    background-image: url(../images/hero-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    /* background-position: center; */
+
+
+}
